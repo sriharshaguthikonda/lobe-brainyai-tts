@@ -1,0 +1,25 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/lobe-brainyai-tts",
+    "generatedAt":  "2026-06-01T06:05:51.9703122Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  2,
+    "totalBytes":  15649324,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "1aa79dee2f76a906745c9685ee56a7d69cea971a",
+                     "path":  ".repo-intel/branches/remote-origin/main__1aa79dee2f76/repo-map-full.json",
+                     "bytes":  7820584
+                 },
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/upstream/main",
+                     "commit":  "1aa79dee2f76a906745c9685ee56a7d69cea971a",
+                     "path":  ".repo-intel/branches/remote-upstream/main__1aa79dee2f76/repo-map-full.json",
+                     "bytes":  7820584
+                 }
+             ]
+}
